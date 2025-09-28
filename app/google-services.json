@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "41135447799",
+    "project_id": "event-planner-6337f",
+    "storage_bucket": "event-planner-6337f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:41135447799:android:738183835197675a6cbdf2",
+        "android_client_info": {
+          "package_name": "com.example.event_planner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLqPIXHFul_RkRdKlFIV4RRuQHvLUFKT0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
